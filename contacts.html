@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Контакты Everya — свяжитесь с нами для консультации по AI-автоматизации и разработке." />
+  <title>Контакты — Everya</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary:      '#4F46E5',
+            'primary-dk': '#4338CA',
+            surface:      '#F5F5F7',
+            'tx-1':       '#1D1D1F',
+            'tx-2':       '#6E6E73',
+            border:       '#D2D2D7',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+
+<body class="font-sans text-tx-1 bg-white antialiased">
+
+<!-- ============================================================ -->
+<!--  MOBILE MENU OVERLAY                                         -->
+<!-- ============================================================ -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Навигация">
+  <button id="close-menu-btn" class="absolute top-5 right-5 w-10 h-10 flex items-center justify-center rounded-full bg-surface text-tx-2 hover:text-tx-1 transition-colors" aria-label="Закрыть меню">
+    <i data-lucide="x" class="w-5 h-5"></i>
+  </button>
+
+  <nav>
+    <a href="index.html"         class="mobile-nav-link">Главная</a>
+    <a href="services.html"      class="mobile-nav-link">Услуги</a>
+    <a href="index.html#cases"   class="mobile-nav-link">Кейсы</a>
+    <a href="index.html#about"   class="mobile-nav-link">О нас</a>
+    <a href="contacts.html"      class="mobile-nav-link" style="color:#4F46E5">Контакты</a>
+    <a href="index.html#faq"     class="mobile-nav-link">FAQ</a>
+  </nav>
+
+  <a href="index.html#contact" class="btn-primary" onclick="closeMobileMenu()">Получить консультацию</a>
+</div>
+
+
+<!-- ============================================================ -->
+<!--  HEADER                                                      -->
+<!-- ============================================================ -->
+<header id="header" class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-xl z-50 border-b border-border/50">
+  <div class="max-w-7xl mx-auto px-6 h-[68px] flex items-center justify-between relative">
+
+    <!-- Logo -->
+    <a href="index.html" class="flex items-center gap-2.5 no-underline">
+      <div class="logo-icon">E</div>
+      <span class="text-[17px] font-700 text-tx-1 tracking-tight" style="font-weight:700">Everya</span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
+      <a href="index.html"         class="nav-link">Главная</a>
+      <a href="services.html"      class="nav-link">Услуги</a>
+      <a href="index.html#cases"   class="nav-link">Кейсы</a>
+      <a href="index.html#about"   class="nav-link">О нас</a>
+      <a href="contacts.html"      class="nav-link" style="color:#4F46E5">Контакты</a>
+      <a href="index.html#faq"     class="nav-link">FAQ</a>
+    </nav>
+
+    <!-- CTA + Burger -->
+    <div class="flex items-center gap-3">
+      <a href="index.html#contact" class="hidden md:inline-flex btn-primary text-sm px-5 py-2.5">
+        Получить консультацию
+      </a>
+      <button id="burger-btn" class="md:hidden w-10 h-10 flex items-center justify-center rounded-xl bg-surface text-tx-2 hover:text-tx-1 transition-colors" aria-label="Открыть меню">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- ============================================================ -->
+<!--  HERO                                                        -->
+<!-- ============================================================ -->
+<section class="hero-section pt-[68px]">
+  <div class="hero-blob hero-blob-1"></div>
+  <div class="hero-blob hero-blob-2"></div>
+  <div class="max-w-[1400px] mx-auto px-6 py-20 relative z-10">
+    <div class="flex items-center gap-6 xl:gap-10">
+
+      <!-- ── LEFT: Telegram chat card ── -->
+      <div class="hidden xl:block w-[270px] flex-shrink-0 fade-in-up">
+        <div class="bg-white border border-border rounded-2xl shadow-lg overflow-hidden">
+          <!-- Chat header -->
+          <div class="px-4 py-3 bg-[#2AABEE] flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0 text-base">🤖</div>
+            <div class="flex-1 min-w-0">
+              <div class="text-[13px] text-white leading-none mb-0.5" style="font-weight:600">Everya</div>
+              <div class="flex items-center gap-1">
+                <div class="w-1.5 h-1.5 rounded-full bg-green-300"></div>
+                <span class="text-[11px] text-white/80">Онлайн</span>
+              </div>
+            </div>
+            <i data-lucide="send" class="w-4 h-4 text-white/60"></i>
+          </div>
+          <!-- Messages -->
+          <div class="p-3 bg-[#F0F2F5] space-y-2">
+            <!-- User message -->
+            <div class="flex justify-end">
+              <div class="bg-[#2AABEE] text-white text-[12px] px-3 py-2 rounded-2xl rounded-tr-sm max-w-[75%] leading-relaxed">
+                Хочу обсудить проект
+              </div>
+            </div>
+            <!-- Bot message -->
+            <div class="flex justify-start gap-2">
+              <div class="w-6 h-6 rounded-full bg-[#2AABEE]/20 flex items-center justify-center flex-shrink-0 mt-auto text-[11px]">🤖</div>
+              <div class="bg-white text-tx-1 text-[12px] px-3 py-2 rounded-2xl rounded-tl-sm max-w-[75%] leading-relaxed shadow-sm">
+                Конечно! Расскажите подробнее 👋
+              </div>
+            </div>
+            <!-- Bot message 2 -->
+            <div class="flex justify-start gap-2">
+              <div class="w-6 h-6 rounded-full flex-shrink-0"></div>
+              <div class="bg-white text-tx-1 text-[12px] px-3 py-2 rounded-2xl rounded-tl-sm max-w-[75%] leading-relaxed shadow-sm">
+                Когда удобно созвониться?
+              </div>
+            </div>
+            <!-- User reply -->
+            <div class="flex justify-end">
+              <div class="bg-[#2AABEE] text-white text-[12px] px-3 py-2 rounded-2xl rounded-tr-sm max-w-[75%] leading-relaxed">
+                В любой день с 10 до 18 🙂
+              </div>
+            </div>
+          </div>
+          <!-- Input mock -->
+          <div class="px-3 py-2.5 bg-white border-t border-border flex items-center gap-2">
+            <div class="flex-1 text-[12px] text-tx-2 bg-surface rounded-xl px-3 py-1.5">Написать...</div>
+            <div class="w-7 h-7 rounded-xl bg-[#2AABEE] flex items-center justify-center flex-shrink-0">
+              <svg width="12" height="12" fill="white" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── CENTER: Main content ── -->
+      <div class="flex-1 text-center min-w-0">
+        <div class="fade-in-up section-badge mb-4">Контакты</div>
+        <h1 class="fade-in-up delay-1 text-5xl md:text-6xl font-800 text-tx-1 tracking-tight mt-2 mb-5" style="font-weight:800">
+          Свяжитесь с нами
+        </h1>
+        <p class="fade-in-up delay-2 text-xl text-tx-2 max-w-2xl mx-auto leading-relaxed">
+          Расскажите о вашей задаче — разберём бесплатно и предложим конкретное решение. Ответим в течение рабочего дня.
+        </p>
+      </div>
+
+      <!-- ── RIGHT: Email compose card ── -->
+      <div class="hidden xl:block w-[270px] flex-shrink-0 fade-in-up delay-2">
+        <div class="bg-white border border-border rounded-2xl shadow-lg overflow-hidden">
+          <!-- Email header -->
+          <div class="px-4 py-3 bg-surface border-b border-border flex items-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4 text-primary"></i>
+            <span class="text-[13px] text-tx-1" style="font-weight:600">Новое письмо</span>
+            <div class="ml-auto flex gap-1.5">
+              <div class="w-2.5 h-2.5 rounded-full bg-border"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-border"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-border"></div>
+            </div>
+          </div>
+          <!-- Fields -->
+          <div class="border-b border-border">
+            <div class="px-4 py-2.5 flex items-center gap-2 border-b border-border/50">
+              <span class="text-[11px] text-tx-2 w-10 flex-shrink-0">Кому</span>
+              <span class="text-[12px] text-primary" style="font-weight:500">hello@everya.ru</span>
+            </div>
+            <div class="px-4 py-2.5 flex items-center gap-2">
+              <span class="text-[11px] text-tx-2 w-10 flex-shrink-0">Тема</span>
+              <span class="text-[12px] text-tx-1">AI для нашего бизнеса</span>
+            </div>
+          </div>
+          <!-- Body -->
+          <div class="px-4 py-3">
+            <p class="text-[12px] text-tx-1 leading-relaxed mb-1">Добрый день!</p>
+            <p class="text-[12px] text-tx-2 leading-relaxed">Хотели бы обсудить внедрение AI‑агента для обработки заявок...</p>
+            <div class="mt-2 flex items-center gap-1.5">
+              <div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+              <span class="text-[11px] text-tx-2 italic">печатает...</span>
+            </div>
+          </div>
+          <!-- Actions -->
+          <div class="px-4 py-3 border-t border-border flex items-center gap-2">
+            <button class="flex items-center gap-1.5 text-[12px] text-tx-2 px-3 py-1.5 rounded-lg bg-surface hover:bg-border/40 transition-colors">
+              <i data-lucide="paperclip" class="w-3.5 h-3.5"></i> Файл
+            </button>
+            <button class="ml-auto flex items-center gap-1.5 text-[12px] text-white px-3 py-1.5 rounded-lg bg-primary">
+              Отправить <i data-lucide="send" class="w-3 h-3"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  CONTACT CHANNELS                                            -->
+<!-- ============================================================ -->
+<section class="bg-surface py-16">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid sm:grid-cols-2 gap-5 max-w-2xl mx-auto fade-in-up">
+
+      <!-- Telegram -->
+      <a href="#" class="group flex flex-col items-start gap-4 p-6 bg-white rounded-3xl border border-border/60 hover:border-primary/40 hover:shadow-md transition-all">
+        <div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
+          <i data-lucide="send" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="text-[13px] font-600 uppercase tracking-wide text-tx-2 mb-1" style="font-weight:600">Telegram</div>
+          <div class="text-[16px] font-600 text-tx-1" style="font-weight:600">@everya_ru</div>
+          <div class="text-[13px] text-tx-2 mt-1">Быстрый ответ</div>
+          <div class="text-[11px] font-500 text-primary/70 mt-2 tracking-wide italic">Менеджер</div>
+        </div>
+      </a>
+
+      <!-- Email -->
+      <a href="mailto:hello@everya.ru" class="group flex flex-col items-start gap-4 p-6 bg-white rounded-3xl border border-border/60 hover:border-primary/40 hover:shadow-md transition-all">
+        <div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
+          <i data-lucide="mail" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="text-[13px] font-600 uppercase tracking-wide text-tx-2 mb-1" style="font-weight:600">Email</div>
+          <div class="text-[16px] font-600 text-tx-1" style="font-weight:600">hello@everya.ru</div>
+          <div class="text-[13px] text-tx-2 mt-1">Ответим в течение дня</div>
+          <div class="text-[11px] font-500 text-primary/70 mt-2 tracking-wide italic">Предложения · Вопросы · Поддержка</div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  CONSULTATION FORM                                           -->
+<!-- ============================================================ -->
+<section class="bg-white py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+      <!-- Left: Copy -->
+      <div>
+        <div class="fade-in-up section-badge">Консультация</div>
+        <h2 class="fade-in-up delay-1 text-4xl md:text-5xl font-800 text-tx-1 tracking-tight mt-2 mb-5" style="font-weight:800">
+          Готовы начать?
+        </h2>
+        <p class="fade-in-up delay-2 text-lg text-tx-2 mb-10 leading-relaxed">
+          Оставьте заявку — свяжемся в течение дня, проведём бесплатную консультацию и предложим решение под вашу задачу.
+        </p>
+
+        <!-- Benefits -->
+        <div class="space-y-4 fade-in-up delay-3">
+          <div class="benefit-item">
+            <div class="benefit-check">
+              <i data-lucide="check" class="w-3 h-3"></i>
+            </div>
+            Бесплатная консультация 30 минут
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-check">
+              <i data-lucide="check" class="w-3 h-3"></i>
+            </div>
+            Ответ в течение рабочего дня
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-check">
+              <i data-lucide="check" class="w-3 h-3"></i>
+            </div>
+            Оценка проекта и коммерческое предложение
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-check">
+              <i data-lucide="check" class="w-3 h-3"></i>
+            </div>
+            Фиксированная цена прописана в договоре
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="fade-in-up delay-2">
+        <div class="bg-surface rounded-3xl p-8 md:p-10 border border-border/50">
+          <form id="contact-form" novalidate>
+
+            <!-- Name -->
+            <div class="form-group mb-5">
+              <label class="form-label" for="name-input">Ваше имя <span class="text-red-500">*</span></label>
+              <input
+                id="name-input"
+                type="text"
+                class="form-input"
+                placeholder="Иван Иванов"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <!-- Phone / Social -->
+            <div class="form-group mb-5">
+              <label class="form-label" for="contact-input">
+                Телефон или ссылка на соцсеть <span class="text-red-500">*</span>
+              </label>
+              <input
+                id="contact-input"
+                type="text"
+                class="form-input"
+                placeholder="+7 999 000-00-00 или @username"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <!-- Topic -->
+            <div class="form-group mb-5">
+              <label class="form-label" for="topic-input">Тема консультации</label>
+              <input
+                id="topic-input"
+                type="text"
+                class="form-input"
+                placeholder="Например: Автоматизация, AI агент и т.д."
+                autocomplete="off"
+              />
+            </div>
+
+            <!-- Consent -->
+            <div class="mb-7">
+              <label class="checkbox-wrapper">
+                <input id="agree-checkbox" type="checkbox" required />
+                <span class="checkbox-text">
+                  Согласен с <a href="#">политикой обработки персональных данных</a>
+                </span>
+              </label>
+            </div>
+
+            <!-- Submit -->
+            <button id="submit-btn" type="submit" class="btn-primary w-full text-base py-4" disabled>
+              Получить консультацию
+            </button>
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  FOOTER                                                      -->
+<!-- ============================================================ -->
+<footer class="bg-tx-1 text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Top row -->
+    <div class="grid md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+
+      <!-- Brand -->
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2.5 mb-4">
+          <div class="w-8 h-8 bg-white rounded-[8px] flex items-center justify-center">
+            <span class="text-tx-1 font-800 text-[14px]" style="font-weight:800">E</span>
+          </div>
+          <span class="text-lg font-700 tracking-tight" style="font-weight:700">Everya</span>
+        </div>
+        <p class="text-white/50 text-[14px] leading-relaxed max-w-xs">
+          Внедрение AI-технологий, автоматизация бизнес-процессов и разработка цифровых продуктов под ключ.
+        </p>
+        <!-- Social -->
+        <div class="flex gap-2 mt-5">
+          <a href="#" class="w-9 h-9 rounded-[10px] bg-white/10 flex items-center justify-center text-white/60 hover:bg-white/20 hover:text-white transition-all" aria-label="Telegram">
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </a>
+          <a href="#contact-form" class="w-9 h-9 rounded-[10px] bg-white/10 flex items-center justify-center text-white/60 hover:bg-white/20 hover:text-white transition-all" aria-label="Email">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Services nav -->
+      <div>
+        <h4 class="text-[13px] font-600 uppercase tracking-wide text-white/40 mb-4" style="font-weight:600">Услуги</h4>
+        <ul class="space-y-3">
+          <li><a href="services.html#ai-agents"   class="text-white/60 text-[14px] hover:text-white transition-colors">AI-агенты</a></li>
+          <li><a href="services.html#automation"  class="text-white/60 text-[14px] hover:text-white transition-colors">Автоматизация</a></li>
+          <li><a href="services.html#websites"    class="text-white/60 text-[14px] hover:text-white transition-colors">Разработка сайтов</a></li>
+          <li><a href="services.html#software"    class="text-white/60 text-[14px] hover:text-white transition-colors">ПО и скрипты</a></li>
+        </ul>
+      </div>
+
+      <!-- Company nav -->
+      <div>
+        <h4 class="text-[13px] font-600 uppercase tracking-wide text-white/40 mb-4" style="font-weight:600">Компания</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html#cases"   class="text-white/60 text-[14px] hover:text-white transition-colors">Кейсы</a></li>
+          <li><a href="index.html#about"   class="text-white/60 text-[14px] hover:text-white transition-colors">О нас</a></li>
+          <li><a href="index.html#faq"     class="text-white/60 text-[14px] hover:text-white transition-colors">FAQ</a></li>
+          <li><a href="contacts.html"      class="text-white/60 text-[14px] hover:text-white transition-colors">Контакты</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom row -->
+    <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-8">
+      <p class="text-white/30 text-[13px]">© 2025 Everya. Все права защищены.</p>
+      <div class="flex gap-6">
+        <a href="#" class="text-white/30 text-[13px] hover:text-white/60 transition-colors">Политика конфиденциальности</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ============================================================ -->
+<!--  SCRIPTS                                                     -->
+<!-- ============================================================ -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

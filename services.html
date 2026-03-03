@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Услуги Everya — AI-агенты, автоматизация бизнес-процессов, разработка сайтов и ПО под ключ для малого и среднего бизнеса." />
+  <title>Услуги — Everya</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary:      '#4F46E5',
+            'primary-dk': '#4338CA',
+            surface:      '#F5F5F7',
+            'tx-1':       '#1D1D1F',
+            'tx-2':       '#6E6E73',
+            border:       '#D2D2D7',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+
+<body class="font-sans text-tx-1 bg-white antialiased">
+
+<!-- ============================================================ -->
+<!--  MOBILE MENU OVERLAY                                         -->
+<!-- ============================================================ -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Навигация">
+  <button id="close-menu-btn" class="absolute top-5 right-5 w-10 h-10 flex items-center justify-center rounded-full bg-surface text-tx-2 hover:text-tx-1 transition-colors" aria-label="Закрыть меню">
+    <i data-lucide="x" class="w-5 h-5"></i>
+  </button>
+
+  <nav>
+    <a href="index.html"         class="mobile-nav-link">Главная</a>
+    <a href="services.html"      class="mobile-nav-link" style="color:#4F46E5">Услуги</a>
+    <a href="index.html#cases"   class="mobile-nav-link">Кейсы</a>
+    <a href="index.html#about"   class="mobile-nav-link">О нас</a>
+    <a href="contacts.html"      class="mobile-nav-link">Контакты</a>
+    <a href="index.html#faq"     class="mobile-nav-link">FAQ</a>
+  </nav>
+
+  <a href="index.html#contact" class="btn-primary" onclick="closeMobileMenu()">Получить консультацию</a>
+</div>
+
+
+<!-- ============================================================ -->
+<!--  HEADER                                                      -->
+<!-- ============================================================ -->
+<header id="header" class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-xl z-50 border-b border-border/50">
+  <div class="max-w-7xl mx-auto px-6 h-[68px] flex items-center justify-between relative">
+
+    <!-- Logo -->
+    <a href="index.html" class="flex items-center gap-2.5 no-underline">
+      <div class="logo-icon">E</div>
+      <span class="text-[17px] font-700 text-tx-1 tracking-tight" style="font-weight:700">Everya</span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
+      <a href="index.html"         class="nav-link">Главная</a>
+      <a href="services.html"      class="nav-link" style="color:#4F46E5">Услуги</a>
+      <a href="index.html#cases"   class="nav-link">Кейсы</a>
+      <a href="index.html#about"   class="nav-link">О нас</a>
+      <a href="contacts.html"      class="nav-link">Контакты</a>
+      <a href="index.html#faq"     class="nav-link">FAQ</a>
+    </nav>
+
+    <!-- CTA + Burger -->
+    <div class="flex items-center gap-3">
+      <a href="index.html#contact" class="hidden md:inline-flex btn-primary text-sm px-5 py-2.5">
+        Получить консультацию
+      </a>
+      <button id="burger-btn" class="md:hidden w-10 h-10 flex items-center justify-center rounded-xl bg-surface text-tx-2 hover:text-tx-1 transition-colors" aria-label="Открыть меню">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- ============================================================ -->
+<!--  HERO                                                        -->
+<!-- ============================================================ -->
+<section class="hero-section pt-[68px]">
+  <div class="hero-blob hero-blob-1"></div>
+  <div class="hero-blob hero-blob-2"></div>
+  <div class="max-w-[1400px] mx-auto px-6 py-20 relative z-10">
+    <div class="flex items-center gap-6 xl:gap-10">
+
+      <!-- ── LEFT: Automation pipeline card ── -->
+      <div class="hidden xl:block w-[270px] flex-shrink-0 fade-in-up">
+        <div class="bg-white border border-border rounded-2xl shadow-lg overflow-hidden">
+          <!-- Card header -->
+          <div class="px-4 py-3 bg-surface border-b border-border flex items-center gap-2">
+            <i data-lucide="zap" class="w-4 h-4 text-primary"></i>
+            <span class="text-[13px] text-tx-1" style="font-weight:600">Сценарий автоматизации</span>
+          </div>
+          <!-- Steps -->
+          <div class="p-4">
+            <!-- Step 1 -->
+            <div class="flex items-center gap-3 p-2.5 bg-surface rounded-xl">
+              <div class="w-7 h-7 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="inbox" class="w-3.5 h-3.5 text-primary"></i>
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="text-[12px] text-tx-1" style="font-weight:600">Новая заявка</div>
+                <div class="text-[11px] text-tx-2">Триггер запущен</div>
+              </div>
+              <div class="w-4 h-4 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                <div class="w-2 h-2 rounded-full bg-green-500"></div>
+              </div>
+            </div>
+            <!-- Connector -->
+            <div class="flex justify-center my-1">
+              <div class="w-px h-4 bg-border"></div>
+            </div>
+            <!-- Step 2 -->
+            <div class="flex items-center gap-3 p-2.5 bg-surface rounded-xl">
+              <div class="w-7 h-7 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="bot" class="w-3.5 h-3.5 text-primary"></i>
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="text-[12px] text-tx-1" style="font-weight:600">AI обрабатывает</div>
+                <div class="text-[11px] text-tx-2">Анализ и решение</div>
+              </div>
+              <div class="w-4 h-4 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                <div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+              </div>
+            </div>
+            <!-- Connector -->
+            <div class="flex justify-center my-1">
+              <div class="w-px h-4 bg-border"></div>
+            </div>
+            <!-- Step 3 -->
+            <div class="flex items-center gap-3 p-2.5 bg-surface rounded-xl">
+              <div class="w-7 h-7 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="database" class="w-3.5 h-3.5 text-primary"></i>
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="text-[12px] text-tx-1" style="font-weight:600">CRM обновлён</div>
+                <div class="text-[11px] text-tx-2">Данные синхронизированы</div>
+              </div>
+              <div class="w-4 h-4 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                <div class="w-2 h-2 rounded-full bg-green-500"></div>
+              </div>
+            </div>
+            <!-- Connector -->
+            <div class="flex justify-center my-1">
+              <div class="w-px h-4 bg-border"></div>
+            </div>
+            <!-- Step 4 -->
+            <div class="flex items-center gap-3 p-2.5 bg-green-50 rounded-xl border border-green-100">
+              <div class="w-7 h-7 rounded-lg bg-green-100 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="check" class="w-3.5 h-3.5 text-green-600"></i>
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="text-[12px] text-tx-1" style="font-weight:600">Уведомление отправлено</div>
+                <div class="text-[11px] text-tx-2">Клиент получил ответ</div>
+              </div>
+              <div class="w-4 h-4 rounded-full bg-green-200 flex items-center justify-center flex-shrink-0">
+                <div class="w-2 h-2 rounded-full bg-green-600"></div>
+              </div>
+            </div>
+          </div>
+          <!-- Card footer -->
+          <div class="px-4 py-3 border-t border-border flex items-center gap-2">
+            <i data-lucide="clock" class="w-3.5 h-3.5 text-tx-2"></i>
+            <span class="text-[12px] text-tx-2">Выполнено за <span class="text-primary" style="font-weight:600">1.4 сек</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── CENTER: Main content ── -->
+      <div class="flex-1 text-center min-w-0">
+        <div class="fade-in-up section-badge mb-4">Услуги</div>
+        <h1 class="fade-in-up delay-1 text-5xl md:text-6xl font-800 text-tx-1 tracking-tight mt-2 mb-5" style="font-weight:800">
+          Что мы делаем?
+        </h1>
+        <p class="fade-in-up delay-2 text-xl text-tx-2 max-w-2xl mx-auto leading-relaxed">
+          Полный спектр технологических решений — от AI-агентов до разработки сайтов. Выбирайте то, что нужно вашему бизнесу прямо сейчас.
+        </p>
+
+        <!-- Quick nav pills -->
+        <div class="fade-in-up delay-3 flex flex-wrap justify-center gap-3 mt-10">
+          <a href="#ai-agents"    class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border text-sm text-tx-2 hover:border-primary hover:text-primary transition-all">
+            <i data-lucide="bot"    class="w-4 h-4"></i> AI-агенты
+          </a>
+          <a href="#automation"   class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border text-sm text-tx-2 hover:border-primary hover:text-primary transition-all">
+            <i data-lucide="zap"    class="w-4 h-4"></i> Автоматизация
+          </a>
+          <a href="#websites"     class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border text-sm text-tx-2 hover:border-primary hover:text-primary transition-all">
+            <i data-lucide="globe"  class="w-4 h-4"></i> Разработка сайтов
+          </a>
+          <a href="#software"     class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-border text-sm text-tx-2 hover:border-primary hover:text-primary transition-all">
+            <i data-lucide="code-2" class="w-4 h-4"></i> ПО и скрипты
+          </a>
+        </div>
+      </div>
+
+      <!-- ── RIGHT: Metrics dashboard card ── -->
+      <div class="hidden xl:block w-[270px] flex-shrink-0 fade-in-up delay-2">
+        <div class="bg-white border border-border rounded-2xl shadow-lg overflow-hidden">
+          <!-- Card header -->
+          <div class="px-4 py-3 bg-surface border-b border-border flex items-center gap-2">
+            <i data-lucide="bar-chart-2" class="w-4 h-4 text-primary"></i>
+            <span class="text-[13px] text-tx-1" style="font-weight:600">Результаты клиентов</span>
+          </div>
+          <!-- Metrics -->
+          <div class="p-4 space-y-3">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="text-[10px] text-tx-2 uppercase tracking-wide mb-0.5">Ручной труд</div>
+                <div class="text-2xl text-primary" style="font-weight:800">−80%</div>
+              </div>
+              <div class="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="trending-down" class="w-4 h-4 text-primary"></i>
+              </div>
+            </div>
+            <div class="h-px bg-border/60"></div>
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="text-[10px] text-tx-2 uppercase tracking-wide mb-0.5">Скорость обработки</div>
+                <div class="text-2xl text-primary" style="font-weight:800">×3</div>
+              </div>
+              <div class="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="zap" class="w-4 h-4 text-primary"></i>
+              </div>
+            </div>
+            <div class="h-px bg-border/60"></div>
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="text-[10px] text-tx-2 uppercase tracking-wide mb-0.5">Конверсия заявок</div>
+                <div class="text-2xl text-green-600" style="font-weight:800">+40%</div>
+              </div>
+              <div class="w-9 h-9 rounded-xl bg-green-100 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="trending-up" class="w-4 h-4 text-green-600"></i>
+              </div>
+            </div>
+            <div class="h-px bg-border/60"></div>
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="text-[10px] text-tx-2 uppercase tracking-wide mb-0.5">Доступность</div>
+                <div class="text-2xl text-tx-1" style="font-weight:800">24/7</div>
+              </div>
+              <div class="w-9 h-9 rounded-xl bg-surface flex items-center justify-center flex-shrink-0">
+                <i data-lucide="clock" class="w-4 h-4 text-tx-2"></i>
+              </div>
+            </div>
+          </div>
+          <!-- Card footer -->
+          <div class="px-4 py-3 border-t border-border flex items-center gap-2">
+            <span class="text-yellow-400 text-sm leading-none">★★★★★</span>
+            <span class="text-[12px] text-tx-2">50+ реализованных проектов</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  SERVICE 1 — AI-АГЕНТЫ                                       -->
+<!-- ============================================================ -->
+<section id="ai-agents" class="bg-surface py-24">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Header -->
+    <div class="flex items-center gap-5 mb-16 fade-in-up">
+      <div class="service-icon flex-shrink-0">
+        <i data-lucide="bot" class="w-7 h-7"></i>
+      </div>
+      <div>
+        <h2 class="text-3xl md:text-4xl font-800 text-tx-1 tracking-tight" style="font-weight:800">AI-агенты</h2>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+
+      <!-- Left: description + process -->
+      <div class="fade-in-up">
+        <p class="text-lg text-tx-2 leading-relaxed mb-10">
+          Умные помощники, которые работают вместо вашего персонала: отвечают клиентам, обрабатывают заявки и выполняют задачи <strong class="text-tx-1">24/7 без выходных и больничных</strong>.
+        </p>
+
+        <h3 class="text-[17px] font-700 text-tx-1 mb-6" style="font-weight:700">Как мы работаем</h3>
+        <div class="space-y-5">
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">1</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Анализ сценариев</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Изучаем, как сейчас обрабатываются обращения: какие вопросы задают клиенты, какие действия повторяются, где теряются заявки.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">2</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Обучение на данных клиента</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Загружаем базу знаний вашего бизнеса: прайсы, FAQ, регламенты, скрипты. Агент говорит вашим голосом и знает ваш продукт.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">3</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Интеграция в каналы</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Подключаем к вашим точкам контакта: сайт, Telegram, WhatsApp, ВКонтакте, Instagram, CRM-система.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">4</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Мониторинг и улучшение</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Отслеживаем качество ответов, дорабатываем сценарии по обратной связи, адаптируем под изменения в бизнесе.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: examples -->
+      <div class="fade-in-up delay-2">
+        <h3 class="text-[17px] font-700 text-tx-1 mb-6" style="font-weight:700">Что можем сделать</h3>
+        <div class="space-y-3">
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="message-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Чат-бот для сайта</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Отвечает на вопросы, берёт контакт, передаёт заявку менеджеру</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="send" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Telegram-бот для заказов</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Принимает заказы, уточняет детали, выставляет счёт — без участия оператора</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="headphones" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">AI-оператор для обработки заявок</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Квалифицирует входящие обращения, раскладывает по нужным менеджерам</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="users" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Агент квалификации лидов</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Автоматически выявляет горячих клиентов и передаёт их в приоритетную очередь</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="help-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Автоответчик FAQ</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Закрывает 80% типовых вопросов клиентов без нагрузки на команду</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="calendar" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Бот для записи и напоминаний</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Записывает клиентов на консультации, отправляет напоминания и собирает подтверждения</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="index.html#contact" class="btn-primary mt-8 inline-flex items-center gap-2">
+          Обсудить проект <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  SERVICE 2 — АВТОМАТИЗАЦИЯ                                   -->
+<!-- ============================================================ -->
+<section id="automation" class="bg-white py-24">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Header -->
+    <div class="flex items-center gap-5 mb-16 fade-in-up">
+      <div class="service-icon flex-shrink-0">
+        <i data-lucide="zap" class="w-7 h-7"></i>
+      </div>
+      <div>
+        <h2 class="text-3xl md:text-4xl font-800 text-tx-1 tracking-tight" style="font-weight:800">Автоматизация</h2>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+
+      <!-- Left: examples (reversed layout) -->
+      <div class="fade-in-up order-2 md:order-1">
+        <h3 class="text-[17px] font-700 text-tx-1 mb-6" style="font-weight:700">Что можем сделать</h3>
+        <div class="space-y-3">
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="bell" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Авто-уведомления клиентам</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Статус заказа, напоминания, подтверждения — отправляются сами в нужный момент</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="refresh-cw" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Синхронизация CRM и мессенджеров</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Данные из чатов автоматически попадают в CRM, ни одна заявка не теряется</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="file-bar-chart" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Автогенерация отчётов</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Ежедневные/еженедельные отчёты формируются и отправляются руководителю сами</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="inbox" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Обработка входящих заявок</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Заявки с сайта, почты, мессенджеров — сортируются и назначаются ответственным автоматически</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="plug" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Интеграция сервисов через API</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Связываем любые системы: 1С, AmoCRM, Bitrix, Google Sheets, Notion, Telegram и другие</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="check-square" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Автоматизация задач и дедлайнов</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Задачи создаются, назначаются и закрываются по триггерам — без ручного контроля</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="index.html#contact" class="btn-primary mt-8 inline-flex items-center gap-2">
+          Обсудить проект <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <!-- Right: description + process -->
+      <div class="fade-in-up delay-2 order-1 md:order-2">
+        <p class="text-lg text-tx-2 leading-relaxed mb-10">
+          Убираем ручной труд там, где он не нужен. <strong class="text-tx-1">Один раз настраиваем — система работает сама</strong>, освобождая вашу команду для задач, которые требуют живого человека.
+        </p>
+
+        <h3 class="text-[17px] font-700 text-tx-1 mb-6" style="font-weight:700">Как мы работаем</h3>
+        <div class="space-y-5">
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">1</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Аудит процессов</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Вместе разбираем, что делается вручную, сколько на это уходит времени и где чаще всего возникают ошибки.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">2</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Карта автоматизации</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Составляем план: что автоматизируем, в какой последовательности, какой эффект даст каждый шаг.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">3</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Настройка триггеров и сценариев</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Разрабатываем цепочки автоматизации, подключаем нужные сервисы, прописываем логику работы.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">4</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Тестирование и запуск</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Проверяем каждый сценарий на реальных данных, исправляем краевые случаи, запускаем в работу.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  SERVICE 3 — РАЗРАБОТКА САЙТОВ                               -->
+<!-- ============================================================ -->
+<section id="websites" class="bg-surface py-24">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Header -->
+    <div class="flex items-center gap-5 mb-16 fade-in-up">
+      <div class="service-icon flex-shrink-0">
+        <i data-lucide="globe" class="w-7 h-7"></i>
+      </div>
+      <div>
+        <h2 class="text-3xl md:text-4xl font-800 text-tx-1 tracking-tight" style="font-weight:800">Разработка сайтов</h2>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+
+      <!-- Left: description + process -->
+      <div class="fade-in-up">
+        <p class="text-lg text-tx-2 leading-relaxed mb-10">
+          Создаём сайты, которые <strong class="text-tx-1">продают, а не просто существуют</strong>. Каждый проект — это конверсионный инструмент, заточенный под цели вашего бизнеса.
+        </p>
+
+        <h3 class="text-[17px] font-700 text-tx-1 mb-6" style="font-weight:700">Как мы работаем</h3>
+        <div class="space-y-5">
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">1</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Брифинг и прототип</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Разбираем цели сайта, целевую аудиторию и конкурентов. Делаем прототип структуры до начала дизайна.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">2</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Дизайн</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Создаём визуал в вашем стиле: логотип, типографика, цвета. Согласовываем макеты до пикселя.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">3</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Разработка</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Верстаем чистый быстрый код, адаптируем под все устройства, подключаем аналитику и формы захвата.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">4</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Запуск и аналитика</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Деплоим, настраиваем метрики, Яндекс.Метрику или GA. После запуска — поддержка и доработки.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: examples -->
+      <div class="fade-in-up delay-2">
+        <h3 class="text-[17px] font-700 text-tx-1 mb-6" style="font-weight:700">Что можем сделать</h3>
+        <div class="space-y-3">
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="layout" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Лендинг для продукта или услуги</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Одностраничный сайт с ясным УТП и конверсионной формой — запускается за 1–2 недели</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="building-2" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Корпоративный сайт</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Полноценный сайт компании с разделами услуг, команды, кейсов и контактов</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="list" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Каталог услуг или продуктов</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Сайт с фильтрацией, карточками товаров/услуг и интеграцией с системой оплаты</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="git-branch" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Мульти-лендинг под разные аудитории</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Несколько вариантов страниц под разные сегменты — проверяем, что работает лучше</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="briefcase" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Сайт-портфолио или визитка</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Для фрилансеров, специалистов и агентств — стильный и быстрый личный сайт</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-2xl border border-border/60">
+            <i data-lucide="mail" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Форма захвата лидов + интеграции</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Квиз, мультишаговая форма, подключение к CRM, Telegram или email — заявки сразу летят куда нужно</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="index.html#contact" class="btn-primary mt-8 inline-flex items-center gap-2">
+          Обсудить проект <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  SERVICE 4 — ПО И СКРИПТЫ                                    -->
+<!-- ============================================================ -->
+<section id="software" class="bg-white py-24">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Header -->
+    <div class="flex items-center gap-5 mb-16 fade-in-up">
+      <div class="service-icon flex-shrink-0">
+        <i data-lucide="code-2" class="w-7 h-7"></i>
+      </div>
+      <div>
+        <h2 class="text-3xl md:text-4xl font-800 text-tx-1 tracking-tight" style="font-weight:800">ПО и скрипты</h2>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+
+      <!-- Left: examples (reversed layout) -->
+      <div class="fade-in-up order-2 md:order-1">
+        <h3 class="text-[17px] font-700 text-tx-1 mb-6" style="font-weight:700">Что можем сделать</h3>
+        <div class="space-y-3">
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="database" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Парсеры и сборщики данных</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Собираем данные с сайтов, маркетплейсов, соцсетей в нужном формате — автоматически и по расписанию</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="file-text" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Скрипты обработки файлов</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Автоматическая обработка Excel, CSV, PDF: фильтрация, объединение, конвертация, отправка</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="link" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Интеграции между системами</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Связываем сервисы, которые не умеют общаться между собой — через API или прямые интеграции</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="bot" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Telegram-боты под задачу</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Бот для команды, для клиентов или для внутренних операций — любой уровень сложности</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="wrench" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Инструменты для команды</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Внутренние дашборды, трекеры, генераторы документов — всё, что ускоряет работу сотрудников</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-surface rounded-2xl border border-border/60">
+            <i data-lucide="table" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+            <div>
+              <div class="font-600 text-tx-1 text-[15px]" style="font-weight:600">Автоматизация Excel и Google Sheets</div>
+              <div class="text-[13px] text-tx-2 mt-0.5">Макросы, скрипты, формулы и Apps Script — таблицы начинают работать сами на вас</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="index.html#contact" class="btn-primary mt-8 inline-flex items-center gap-2">
+          Обсудить проект <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <!-- Right: description + process -->
+      <div class="fade-in-up delay-2 order-1 md:order-2">
+        <p class="text-lg text-tx-2 leading-relaxed mb-10">
+          Когда готового решения нет — мы пишем его с нуля. <strong class="text-tx-1">Кастомное ПО и скрипты</strong> под вашу специфику, без лишних функций и переплаты за ненужное.
+        </p>
+
+        <h3 class="text-[17px] font-700 text-tx-1 mb-6" style="font-weight:700">Как мы работаем</h3>
+        <div class="space-y-5">
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">1</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Постановка задачи</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Фиксируем, что должно происходить на входе и на выходе. Определяем ограничения, данные, интерфейс.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">2</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Архитектура решения</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Выбираем технологии и подход. Делаем быстрый прототип, чтобы согласовать логику до полной разработки.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">3</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Разработка</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Пишем, тестируем, исправляем. На каждом этапе — демонстрация и обратная связь от вас.</div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-700 flex-shrink-0 mt-0.5" style="font-weight:700">4</div>
+            <div>
+              <div class="font-600 text-tx-1 mb-1" style="font-weight:600">Деплой и документация</div>
+              <div class="text-[15px] text-tx-2 leading-relaxed">Разворачиваем на сервере или передаём готовый инструмент. Пишем инструкцию — чтобы вы могли всё сами.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  CTA SECTION                                                  -->
+<!-- ============================================================ -->
+<section class="bg-primary py-24">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <div class="fade-in-up">
+      <h2 class="text-4xl md:text-5xl font-800 text-white tracking-tight mb-5" style="font-weight:800">
+        Готовы автоматизировать?
+      </h2>
+      <p class="text-xl text-white/70 leading-relaxed mb-10">
+        Расскажите о вашей задаче — разберём, что даст максимальный эффект, и предложим конкретное решение. Бесплатно.
+      </p>
+      <a href="index.html#contact" class="inline-flex items-center gap-2 bg-white text-primary font-700 px-8 py-4 rounded-2xl text-lg hover:bg-white/90 transition-all" style="font-weight:700">
+        Получить консультацию <i data-lucide="arrow-right" class="w-5 h-5"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<!--  FOOTER                                                      -->
+<!-- ============================================================ -->
+<footer class="bg-tx-1 text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Top row -->
+    <div class="grid md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+
+      <!-- Brand -->
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2.5 mb-4">
+          <div class="w-8 h-8 bg-white rounded-[8px] flex items-center justify-center">
+            <span class="text-tx-1 font-800 text-[14px]" style="font-weight:800">E</span>
+          </div>
+          <span class="text-lg font-700 tracking-tight" style="font-weight:700">Everya</span>
+        </div>
+        <p class="text-white/50 text-[14px] leading-relaxed max-w-xs">
+          Внедрение AI-технологий, автоматизация бизнес-процессов и разработка цифровых продуктов под ключ.
+        </p>
+        <!-- Social -->
+        <div class="flex gap-2 mt-5">
+          <a href="#" class="w-9 h-9 rounded-[10px] bg-white/10 flex items-center justify-center text-white/60 hover:bg-white/20 hover:text-white transition-all" aria-label="Telegram">
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </a>
+          <a href="contacts.html" class="w-9 h-9 rounded-[10px] bg-white/10 flex items-center justify-center text-white/60 hover:bg-white/20 hover:text-white transition-all" aria-label="Email">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Services nav -->
+      <div>
+        <h4 class="text-[13px] font-600 uppercase tracking-wide text-white/40 mb-4" style="font-weight:600">Услуги</h4>
+        <ul class="space-y-3">
+          <li><a href="#ai-agents"   class="text-white/60 text-[14px] hover:text-white transition-colors">AI-агенты</a></li>
+          <li><a href="#automation"  class="text-white/60 text-[14px] hover:text-white transition-colors">Автоматизация</a></li>
+          <li><a href="#websites"    class="text-white/60 text-[14px] hover:text-white transition-colors">Разработка сайтов</a></li>
+          <li><a href="#software"    class="text-white/60 text-[14px] hover:text-white transition-colors">ПО и скрипты</a></li>
+        </ul>
+      </div>
+
+      <!-- Company nav -->
+      <div>
+        <h4 class="text-[13px] font-600 uppercase tracking-wide text-white/40 mb-4" style="font-weight:600">Компания</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html#cases"   class="text-white/60 text-[14px] hover:text-white transition-colors">Кейсы</a></li>
+          <li><a href="index.html#about"   class="text-white/60 text-[14px] hover:text-white transition-colors">О нас</a></li>
+          <li><a href="index.html#faq"     class="text-white/60 text-[14px] hover:text-white transition-colors">FAQ</a></li>
+          <li><a href="contacts.html" class="text-white/60 text-[14px] hover:text-white transition-colors">Контакты</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom row -->
+    <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-8">
+      <p class="text-white/30 text-[13px]">© 2025 Everya. Все права защищены.</p>
+      <div class="flex gap-6">
+        <a href="#" class="text-white/30 text-[13px] hover:text-white/60 transition-colors">Политика конфиденциальности</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ============================================================ -->
+<!--  SCRIPTS                                                     -->
+<!-- ============================================================ -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
